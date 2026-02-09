@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxora – Premium Store</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:'Inter',sans-serif;
+    background:#f6f6f6;
+    color:#222;
+}
+
+/* NAVBAR */
+nav{
+    background:#111;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+nav h1{
+    font-family:'Playfair Display',serif;
+    color:#d4af37;
+    font-size:28px;
+}
+nav a{
+    color:#eee;
+    margin-left:30px;
+    text-decoration:none;
+    font-size:14px;
+}
+nav a:hover{
+    color:#d4af37;
+}
+
+/* HERO */
+.hero{
+    background:
+    linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1441986300917-64674bd600d8") center/cover;
+    height:80vh;
+    display:flex;
+    align-items:center;
+    padding:0 8%;
+}
+.hero h2{
+    font-family:'Playfair Display',serif;
+    color:#fff;
+    font-size:52px;
+}
+.hero p{
+    color:#ddd;
+    margin:20px 0 30px;
+}
+.hero button{
+    padding:14px 40px;
+    border:none;
+    background:#d4af37;
+    font-size:15px;
+    cursor:pointer;
+}
+
+/* SECTION */
+section{
+    padding:80px 8%;
+}
+.title{
+    text-align:center;
+    margin-bottom:60px;
+}
+.title h2{
+    font-family:'Playfair Display',serif;
+    font-size:38px;
+}
+
+/* PRODUCTS */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:35px;
+}
+.product{
+    background:#fff;
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.4s;
+}
+.product:hover{
+    transform:translateY(-10px);
+}
+.product img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    transition:.4s;
+}
+.product:hover img{
+    transform:scale(1.08);
+}
+.product-info{
+    padding:25px;
+}
+.product-info h3{
+    margin-bottom:8px;
+}
+.price{
+    color:#d4af37;
+    font-weight:600;
+    margin-bottom:15px;
+}
+.product-info button{
+    width:100%;
+    padding:12px;
+    background:#111;
+    color:#fff;
+    border:none;
+    cursor:pointer;
+}
+.product-info button:hover{
+    background:#d4af37;
+    color:#111;
+}
+
+/* FEATURES */
+.features{
+    background:#111;
+    color:#eee;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+    text-align:center;
+}
+.features div{
+    padding:40px 20px;
+}
+.features h3{
+    margin-bottom:10px;
+    color:#d4af37;
+}
+
+/* FOOTER */
+footer{
+    background:#111;
+    color:#aaa;
+    text-align:center;
+    padding:30px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .hero h2{
+        font-size:36px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>Luxora</h1>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">Collections</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <div>
+        <h2>Luxury You Can Wear</h2>
+        <p>Premium fashion & lifestyle products</p>
+        <button>Shop Now</button>
+    </div>
+</div>
+
+<section>
+    <div class="title">
+        <h2>Featured Products</h2>
+    </div>
+
+    <div class="products">
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30">
+            <div class="product-info">
+                <h3>Classic Watch</h3>
+                <div class="price">₹12,999</div>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f">
+            <div class="product-info">
+                <h3>Leather Handbag</h3>
+                <div class="price">₹8,499</div>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+            <div class="product-info">
+                <h3>Premium Sneakers</h3>
+                <div class="price">₹6,999</div>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c">
+            <div class="product-info">
+                <h3>Designer Jacket</h3>
+                <div class="price">₹9,999</div>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="features">
+    <div>
+        <h3>Fast Delivery</h3>
+        <p>Across India</p>
+    </div>
+    <div>
+        <h3>Secure Payments</h3>
+        <p>100% Safe Checkout</p>
+    </div>
+    <div>
+        <h3>Premium Quality</h3>
+        <p>Luxury materials</p>
+    </div>
+    <div>
+        <h3>Customer Support</h3>
+        <p>24/7 Assistance</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Luxora Store | E-commerce Sample Website
+</footer>
+
+</body>
+</html>

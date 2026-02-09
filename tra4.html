@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TripCompare — Find Your Perfect Tour</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+body{
+    background:#f4f6f9;
+    color:#222;
+}
+
+/* NAV */
+nav{
+    padding:20px 8%;
+    background:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+}
+nav h1{
+    font-size:26px;
+    color:#1a73e8;
+}
+nav a{
+    margin-left:30px;
+    text-decoration:none;
+    color:#555;
+    font-size:14px;
+}
+
+/* HERO */
+.hero{
+    padding:80px 8%;
+    background:linear-gradient(120deg,#1a73e8,#0b5ed7);
+    color:#fff;
+}
+.hero h2{
+    font-size:46px;
+    max-width:600px;
+}
+.hero p{
+    margin:20px 0 35px;
+    max-width:500px;
+    opacity:.9;
+}
+.hero button{
+    padding:14px 40px;
+    border:none;
+    background:#fff;
+    color:#1a73e8;
+    font-weight:600;
+    cursor:pointer;
+    border-radius:30px;
+}
+
+/* FILTERS */
+.filters{
+    padding:40px 8%;
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+.filters button{
+    padding:12px 30px;
+    border:1px solid #ddd;
+    background:#fff;
+    cursor:pointer;
+    border-radius:30px;
+}
+
+/* TABLE */
+.compare{
+    padding:40px 8%;
+    overflow-x:auto;
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+    min-width:800px;
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+}
+th,td{
+    padding:20px;
+    text-align:center;
+    border-bottom:1px solid #eee;
+}
+th{
+    background:#f9fafb;
+    font-weight:500;
+}
+.price{
+    font-size:20px;
+    font-weight:600;
+    color:#1a73e8;
+}
+.badge{
+    display:inline-block;
+    padding:6px 14px;
+    background:#e8f0fe;
+    color:#1a73e8;
+    border-radius:20px;
+    font-size:12px;
+}
+.book{
+    padding:10px 26px;
+    background:#1a73e8;
+    border:none;
+    color:#fff;
+    cursor:pointer;
+    border-radius:20px;
+}
+
+/* FOOTER */
+footer{
+    padding:40px;
+    text-align:center;
+    font-size:14px;
+    color:#666;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .hero h2{font-size:36px;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>TripCompare</h1>
+    <div>
+        <a href="#">Compare</a>
+        <a href="#">Destinations</a>
+        <a href="#">Deals</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h2>Compare Tour Packages.<br>Choose the Best.</h2>
+    <p>Side-by-side comparison of prices, stays, experiences, and inclusions — all in one place.</p>
+    <button>Start Comparing</button>
+</section>
+
+<section class="filters">
+    <button>All Packages</button>
+    <button>Budget</button>
+    <button>Luxury</button>
+    <button>Honeymoon</button>
+    <button>Family</button>
+</section>
+
+<section class="compare">
+<table>
+    <tr>
+        <th>Package</th>
+        <th>Duration</th>
+        <th>Hotel</th>
+        <th>Inclusions</th>
+        <th>Price</th>
+        <th></th>
+    </tr>
+
+    <tr>
+        <td>
+            Maldives Bliss<br>
+            <span class="badge">Honeymoon</span>
+        </td>
+        <td>5 Nights</td>
+        <td>Overwater Villa ⭐⭐⭐⭐⭐</td>
+        <td>Flights • Meals • Private Cruise</td>
+        <td class="price">₹1,89,999</td>
+        <td><button class="book">Book</button></td>
+    </tr>
+
+    <tr>
+        <td>
+            European Highlights<br>
+            <span class="badge">Luxury</span>
+        </td>
+        <td>10 Nights</td>
+        <td>4–5 Star Hotels</td>
+        <td>Flights • Sightseeing • Transfers</td>
+        <td class="price">₹2,49,999</td>
+        <td><button class="book">Book</button></td>
+    </tr>
+
+    <tr>
+        <td>
+            Bali Escape<br>
+            <span class="badge">Budget</span>
+        </td>
+        <td>6 Nights</td>
+        <td>Resort + Villa</td>
+        <td>Flights • Breakfast • Activities</td>
+        <td class="price">₹89,999</td>
+        <td><button class="book">Book</button></td>
+    </tr>
+
+</table>
+</section>
+
+<footer>
+    © 2026 TripCompare — Smart Travel Decisions
+</footer>
+
+</body>
+</html>

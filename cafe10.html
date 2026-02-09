@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BLACKFUEL — Coffee Roastery</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Oswald:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:'Montserrat',sans-serif;
+    background:#111;
+    color:#e5e5e5;
+    overflow-x:hidden;
+}
+
+/* NAV */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,.85);
+    z-index:10;
+    border-bottom:1px solid #222;
+}
+nav h1{
+    font-family:'Oswald',sans-serif;
+    letter-spacing:3px;
+    font-size:26px;
+}
+nav a{
+    color:#e5e5e5;
+    text-decoration:none;
+    margin-left:30px;
+    font-size:13px;
+    letter-spacing:1px;
+    opacity:.75;
+}
+nav a:hover{opacity:1;}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(to bottom,rgba(0,0,0,.35),rgba(0,0,0,.95)),
+    url("https://images.unsplash.com/photo-1509042239860-f550ce710b93");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding:0 8%;
+}
+.hero-content{
+    max-width:600px;
+    animation:fadeUp 2s ease;
+}
+.hero h2{
+    font-family:'Oswald',sans-serif;
+    font-size:68px;
+    letter-spacing:4px;
+    line-height:1.05;
+}
+.hero span{
+    color:#c48f4d;
+}
+.hero p{
+    margin:30px 0 45px;
+    max-width:500px;
+    opacity:.8;
+}
+.hero button{
+    padding:16px 50px;
+    border:none;
+    background:#c48f4d;
+    color:#111;
+    font-size:13px;
+    letter-spacing:2px;
+    cursor:pointer;
+}
+
+/* SECTION */
+section{
+    padding:120px 8%;
+}
+
+/* PROCESS */
+.process{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:50px;
+}
+.step{
+    border-left:4px solid #c48f4d;
+    padding-left:25px;
+}
+.step h3{
+    font-family:'Oswald',sans-serif;
+    letter-spacing:2px;
+    font-size:24px;
+}
+.step p{
+    margin-top:15px;
+    opacity:.75;
+}
+
+/* ROASTS */
+.roasts{
+    text-align:center;
+}
+.roasts h2{
+    font-family:'Oswald',sans-serif;
+    font-size:52px;
+    letter-spacing:3px;
+    margin-bottom:70px;
+}
+.roast-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:50px;
+}
+.roast-card{
+    background:#1b1b1b;
+    padding:40px;
+    border:1px solid #222;
+    transition:.4s;
+}
+.roast-card:hover{
+    transform:translateY(-12px);
+    border-color:#c48f4d;
+}
+.roast-card h4{
+    font-family:'Oswald',sans-serif;
+    font-size:26px;
+    letter-spacing:2px;
+}
+.roast-card span{
+    display:block;
+    margin:18px 0;
+    color:#c48f4d;
+}
+.roast-card p{
+    font-size:14px;
+    opacity:.75;
+}
+
+/* SPACE */
+.space{
+    background:
+    linear-gradient(to right,rgba(0,0,0,.85),rgba(0,0,0,.95)),
+    url("https://images.unsplash.com/photo-1511920170033-f8396924c348");
+    background-size:cover;
+    background-position:center;
+    padding:140px 8%;
+}
+.space h2{
+    font-family:'Oswald',sans-serif;
+    font-size:52px;
+    letter-spacing:3px;
+}
+.space p{
+    max-width:520px;
+    margin:25px 0 40px;
+    opacity:.8;
+}
+.space button{
+    padding:16px 55px;
+    background:#fff;
+    color:#111;
+    border:none;
+    font-size:13px;
+    cursor:pointer;
+}
+
+/* VISIT */
+.visit{
+    text-align:center;
+}
+.visit h2{
+    font-family:'Oswald',sans-serif;
+    font-size:48px;
+    letter-spacing:3px;
+}
+.visit p{
+    margin:20px auto 40px;
+    max-width:600px;
+    opacity:.75;
+}
+.visit button{
+    padding:16px 60px;
+    border:1px solid #c48f4d;
+    background:transparent;
+    color:#c48f4d;
+    font-size:13px;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    padding:40px;
+    text-align:center;
+    font-size:13px;
+    opacity:.6;
+    border-top:1px solid #222;
+}
+
+/* ANIM */
+@keyframes fadeUp{
+    from{opacity:0;transform:translateY(50px);}
+    to{opacity:1;transform:translateY(0);}
+}
+
+/* MOBILE */
+@media(max-width:900px){
+    .hero h2{font-size:42px;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>BLACKFUEL</h1>
+    <div>
+        <a href="#">Process</a>
+        <a href="#">Roasts</a>
+        <a href="#">Space</a>
+        <a href="#">Visit</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>ROASTED.<br><span>NOT REFINED.</span></h2>
+        <p>We roast coffee in small batches. No shortcuts. No compromises. Only raw flavor.</p>
+        <button>Explore Roasts</button>
+    </div>
+</section>
+
+<section class="process">
+    <div class="step">
+        <h3>SOURCE</h3>
+        <p>Direct trade beans from ethical farms.</p>
+    </div>
+    <div class="step">
+        <h3>ROAST</h3>
+        <p>Slow drum roasting for maximum depth.</p>
+    </div>
+    <div class="step">
+        <h3>BREW</h3>
+        <p>Precision extraction, nothing automatic.</p>
+    </div>
+</section>
+
+<section class="roasts">
+    <h2>SIGNATURE ROASTS</h2>
+    <div class="roast-grid">
+        <div class="roast-card">
+            <h4>IRON DARK</h4>
+            <span>₹620 / 250g</span>
+            <p>Smoky, bold, high caffeine.</p>
+        </div>
+        <div class="roast-card">
+            <h4>CONCRETE MEDIUM</h4>
+            <span>₹580 / 250g</span>
+            <p>Chocolate, balanced acidity.</p>
+        </div>
+        <div class="roast-card">
+            <h4>RAW LIGHT</h4>
+            <span>₹550 / 250g</span>
+            <p>Bright citrus, floral finish.</p>
+        </div>
+    </div>
+</section>
+
+<section class="space">
+    <h2>THE ROASTERY</h2>
+    <p>An industrial space built for people who care more about the coffee than the comfort.</p>
+    <button>Visit Us</button>
+</section>
+
+<section class="visit">
+    <h2>COME THROUGH</h2>
+    <p>Open daily. No reservations. No fluff. Just coffee.</p>
+    <button>Get Directions</button>
+</section>
+
+<footer>
+    © 2026 BLACKFUEL — Coffee Roastery
+</footer>
+
+</body>
+</html>

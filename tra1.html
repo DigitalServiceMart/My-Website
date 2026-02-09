@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TRIPLY — Travel Bookings</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+body{
+    background:#f2f4f7;
+    color:#222;
+}
+
+/* NAVBAR */
+nav{
+    background:#fff;
+    padding:15px 6%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+    position:sticky;
+    top:0;
+    z-index:99;
+}
+.logo{
+    font-size:26px;
+    font-weight:700;
+    color:#0a6cff;
+}
+.menu{
+    display:flex;
+    gap:25px;
+    font-size:14px;
+    font-weight:500;
+}
+.menu span{
+    cursor:pointer;
+}
+.menu span:hover{
+    color:#0a6cff;
+}
+.account{
+    font-size:14px;
+}
+
+/* HERO */
+.hero{
+    background:linear-gradient(120deg,#0a6cff,#003580);
+    padding:60px 6% 120px;
+    color:#fff;
+}
+.hero h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+.hero p{
+    opacity:.9;
+}
+
+/* SEARCH BOX */
+.search-box{
+    background:#fff;
+    max-width:1000px;
+    margin:-80px auto 60px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
+
+/* TABS */
+.tabs{
+    display:flex;
+    gap:25px;
+    margin-bottom:25px;
+    font-size:14px;
+    font-weight:600;
+}
+.tabs span{
+    cursor:pointer;
+    padding-bottom:6px;
+}
+.tabs .active{
+    color:#0a6cff;
+    border-bottom:2px solid #0a6cff;
+}
+
+/* FORM */
+.form{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+.form input, .form select, .form button{
+    padding:14px;
+    border-radius:10px;
+    border:1px solid #ddd;
+    font-size:14px;
+}
+.form button{
+    background:#0a6cff;
+    color:#fff;
+    border:none;
+    cursor:pointer;
+}
+
+/* OFFERS */
+section{
+    padding:50px 6%;
+}
+section h2{
+    font-size:22px;
+    margin-bottom:25px;
+}
+.offers{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:20px;
+}
+.offer{
+    background:#fff;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+.offer h4{
+    font-size:16px;
+}
+.offer p{
+    font-size:13px;
+    color:#555;
+    margin-top:8px;
+}
+
+/* DESTINATIONS */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+.card{
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+.card:hover{
+    transform:translateY(-8px);
+}
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+.card .info{
+    padding:15px;
+}
+.card span{
+    color:#0a6cff;
+    font-size:14px;
+    font-weight:500;
+}
+
+/* FOOTER */
+footer{
+    background:#111;
+    color:#aaa;
+    padding:50px 6%;
+}
+.footer-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:35px;
+}
+footer h4{
+    color:#fff;
+    margin-bottom:12px;
+}
+.copy{
+    text-align:center;
+    margin-top:25px;
+    font-size:13px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .menu{
+        display:none;
+    }
+    .hero h1{
+        font-size:32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">TRIPLY</div>
+    <div class="menu">
+        <span>Flights</span>
+        <span>Hotels</span>
+        <span>Holidays</span>
+        <span>Trains</span>
+        <span>Buses</span>
+    </div>
+    <div class="account">Login / Signup</div>
+</nav>
+
+<div class="hero">
+    <h1>Book Flights, Hotels & Holidays</h1>
+    <p>India’s smart travel booking platform</p>
+</div>
+
+<div class="search-box">
+    <div class="tabs">
+        <span class="active">Flights</span>
+        <span>Hotels</span>
+        <span>Holidays</span>
+    </div>
+
+    <div class="form">
+        <input type="text" placeholder="From">
+        <input type="text" placeholder="To">
+        <input type="date">
+        <input type="date">
+        <select>
+            <option>1 Traveller</option>
+            <option>2 Travellers</option>
+            <option>3 Travellers</option>
+        </select>
+        <button>Search</button>
+    </div>
+</div>
+
+<section>
+    <h2>Exclusive Offers</h2>
+    <div class="offers">
+        <div class="offer">
+            <h4>Flights Discount</h4>
+            <p>Save up to ₹5,000 on domestic flights</p>
+        </div>
+        <div class="offer">
+            <h4>Hotel Deals</h4>
+            <p>Luxury stays at lowest prices</p>
+        </div>
+        <div class="offer">
+            <h4>Holiday Packages</h4>
+            <p>Flat 30% off on international trips</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Popular Destinations</h2>
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+            <div class="info">
+                <h4>Goa</h4>
+                <span>From ₹6,999</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1">
+            <div class="info">
+                <h4>Bali</h4>
+                <span>From ₹24,999</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+            <div class="info">
+                <h4>Paris</h4>
+                <span>From ₹54,999</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <div class="footer-grid">
+        <div>
+            <h4>About TRIPLY</h4>
+            <p>One-stop solution for flights, hotels & holiday bookings.</p>
+        </div>
+        <div>
+            <h4>Quick Links</h4>
+            <p>Flights<br>Hotels<br>Holidays</p>
+        </div>
+        <div>
+            <h4>Support</h4>
+            <p>Contact Us<br>FAQ<br>Terms</p>
+        </div>
+    </div>
+    <div class="copy">
+        © 2026 TRIPLY Travel Platform
+    </div>
+</footer>
+
+</body>
+</html>

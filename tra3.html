@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ÉTERNITÉ — Honeymoon Experiences</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0c0c0c;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* NAV */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:25px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.4);
+    backdrop-filter:blur(10px);
+    z-index:10;
+}
+nav h1{
+    font-family:'Playfair Display',serif;
+    font-size:26px;
+    letter-spacing:2px;
+}
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:30px;
+    font-size:14px;
+    opacity:.8;
+}
+nav a:hover{
+    opacity:1;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(to bottom,rgba(0,0,0,.55),rgba(0,0,0,.9)),
+    url("https://images.unsplash.com/photo-1506929562872-bb421503ef21");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding:0 8%;
+}
+.hero-content{
+    max-width:550px;
+    animation:fadeUp 2s ease;
+}
+.hero h2{
+    font-family:'Playfair Display',serif;
+    font-size:60px;
+    line-height:1.1;
+}
+.hero p{
+    margin:25px 0 40px;
+    font-size:16px;
+    opacity:.85;
+}
+.hero button{
+    padding:15px 45px;
+    border:none;
+    background:#d4af37;
+    color:#000;
+    font-size:15px;
+    letter-spacing:1px;
+    cursor:pointer;
+}
+
+/* SECTION */
+section{
+    padding:120px 8%;
+}
+.title{
+    font-family:'Playfair Display',serif;
+    font-size:42px;
+    margin-bottom:60px;
+    text-align:center;
+}
+
+/* EXPERIENCES */
+.exp-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:40px;
+}
+.exp{
+    position:relative;
+    overflow:hidden;
+    border-radius:20px;
+}
+.exp img{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+    transition:1s;
+}
+.exp:hover img{
+    transform:scale(1.1);
+}
+.exp-text{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    padding:30px;
+    background:linear-gradient(to top,rgba(0,0,0,.85),transparent);
+}
+.exp-text h3{
+    font-family:'Playfair Display',serif;
+    font-size:26px;
+}
+.exp-text span{
+    font-size:14px;
+    opacity:.8;
+}
+
+/* PRIVATE MOMENTS */
+.moment{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+.moment img{
+    width:100%;
+    border-radius:25px;
+}
+.moment h3{
+    font-family:'Playfair Display',serif;
+    font-size:38px;
+}
+.moment p{
+    margin:25px 0;
+    opacity:.85;
+}
+
+/* CTA */
+.cta{
+    background:
+    linear-gradient(to right,rgba(0,0,0,.8),rgba(0,0,0,.9)),
+    url("https://images.unsplash.com/photo-1526045478516-99145907023c");
+    background-size:cover;
+    padding:120px 8%;
+    text-align:center;
+}
+.cta h2{
+    font-family:'Playfair Display',serif;
+    font-size:48px;
+}
+.cta button{
+    margin-top:40px;
+    padding:16px 50px;
+    border:none;
+    background:#fff;
+    color:#000;
+    font-size:15px;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    padding:40px;
+    text-align:center;
+    font-size:14px;
+    opacity:.6;
+}
+
+/* ANIM */
+@keyframes fadeUp{
+    from{opacity:0;transform:translateY(40px);}
+    to{opacity:1;transform:translateY(0);}
+}
+
+/* MOBILE */
+@media(max-width:900px){
+    .hero h2{font-size:42px;}
+    .moment{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>ÉTERNITÉ</h1>
+    <div>
+        <a href="#">Experiences</a>
+        <a href="#">Destinations</a>
+        <a href="#">Moments</a>
+        <a href="#">Plan Yours</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Your Love.<br>Your Escape.</h2>
+        <p>Intimate journeys crafted for couples who want more than a vacation — they want a memory that lasts forever.</p>
+        <button>Design Our Honeymoon</button>
+    </div>
+</section>
+
+<section>
+    <h2 class="title">Signature Experiences</h2>
+    <div class="exp-grid">
+        <div class="exp">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+            <div class="exp-text">
+                <h3>Overwater Bliss</h3>
+                <span>Maldives • Private Villas</span>
+            </div>
+        </div>
+        <div class="exp">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21">
+            <div class="exp-text">
+                <h3>European Romance</h3>
+                <span>Paris • Amalfi • Santorini</span>
+            </div>
+        </div>
+        <div class="exp">
+            <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090">
+            <div class="exp-text">
+                <h3>Desert Seduction</h3>
+                <span>Private Dunes • Candle Dinners</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="moment">
+    <img src="https://images.unsplash.com/photo-1523430410476-0185cb1f6ff9">
+    <div>
+        <h3>Moments Made Only for Two</h3>
+        <p>No crowds. No rush. Just sunsets, whispers, champagne, and a world that pauses for your love.</p>
+        <button style="padding:14px 40px;border:none;background:#d4af37;color:#000;">Explore Intimacy</button>
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Begin Your Forever</h2>
+    <button>Speak to a Honeymoon Curator</button>
+</section>
+
+<footer>
+    © 2026 ÉTERNITÉ — Luxury Honeymoon Experiences
+</footer>
+
+</body>
+</html>

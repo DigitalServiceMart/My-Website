@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Élan Restaurant & Café</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:'Raleway',sans-serif;
+    background:#f6f4f1;
+    color:#2c2c2c;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(18,18,18,0.95);
+    z-index:1000;
+}
+nav h1{
+    font-family:'Playfair Display',serif;
+    color:#c9b37e;
+    font-size:28px;
+    letter-spacing:2px;
+}
+nav a{
+    color:#e5e5e5;
+    margin-left:32px;
+    text-decoration:none;
+    font-size:13px;
+    letter-spacing:1px;
+}
+nav a:hover{
+    color:#c9b37e;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("https://images.unsplash.com/photo-1544148103-0773bf10d330") center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+}
+.hero h2{
+    font-family:'Playfair Display',serif;
+    font-size:58px;
+    color:#fff;
+    letter-spacing:1px;
+}
+.hero p{
+    margin:22px auto 35px;
+    color:#ddd;
+    font-size:18px;
+    max-width:650px;
+}
+.hero button{
+    padding:15px 44px;
+    background:#c9b37e;
+    border:none;
+    font-size:14px;
+    letter-spacing:1px;
+    cursor:pointer;
+}
+
+/* SECTION */
+section{
+    padding:100px 8%;
+}
+.title{
+    text-align:center;
+    margin-bottom:70px;
+}
+.title h2{
+    font-family:'Playfair Display',serif;
+    font-size:42px;
+}
+.title p{
+    color:#777;
+    margin-top:10px;
+}
+
+/* PHILOSOPHY */
+.philosophy{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+.philosophy img{
+    width:100%;
+    border-radius:14px;
+}
+.philosophy p{
+    line-height:1.9;
+    color:#555;
+}
+
+/* MENU */
+.menu{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:35px;
+}
+.menu-card{
+    background:#fff;
+    padding:40px;
+    border-radius:16px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.08);
+    transition:.4s;
+}
+.menu-card:hover{
+    transform:translateY(-12px);
+}
+.menu-card h3{
+    font-family:'Playfair Display',serif;
+    margin-bottom:12px;
+}
+.menu-card span{
+    color:#c9b37e;
+    font-weight:600;
+    letter-spacing:1px;
+}
+
+/* CHEF */
+.chef{
+    background:#121212;
+    color:#eee;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+.chef img{
+    width:100%;
+    border-radius:14px;
+}
+.chef h2{
+    font-family:'Playfair Display',serif;
+    color:#c9b37e;
+}
+.chef p{
+    margin-top:20px;
+    line-height:1.9;
+    color:#ccc;
+}
+
+/* CTA */
+.cta{
+    background:
+    linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+    url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0") center/cover;
+    text-align:center;
+    padding:130px 20px;
+}
+.cta h2{
+    font-family:'Playfair Display',serif;
+    color:#fff;
+    font-size:48px;
+}
+.cta button{
+    margin-top:30px;
+    padding:16px 48px;
+    background:#c9b37e;
+    border:none;
+    font-size:15px;
+    letter-spacing:1px;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    background:#121212;
+    color:#999;
+    text-align:center;
+    padding:35px;
+    font-size:14px;
+}
+
+/* ANIMATION */
+.fade{
+    opacity:0;
+    transform:translateY(40px);
+    transition:1s;
+}
+.fade.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .philosophy,.chef{
+        grid-template-columns:1fr;
+    }
+    .hero h2{
+        font-size:36px;
+    }
+    nav div{
+        display:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>ÉLAN</h1>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">Philosophy</a>
+        <a href="#">Reserve</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <div>
+        <h2>Where Dining Becomes Art</h2>
+        <p>
+            A refined restaurant & café experience inspired by
+            timeless elegance, handcrafted flavors, and calm luxury.
+        </p>
+        <button>Reserve Your Table</button>
+    </div>
+</div>
+
+<section class="fade">
+    <div class="title">
+        <h2>Our Philosophy</h2>
+        <p>Crafted with intention</p>
+    </div>
+    <div class="philosophy">
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de">
+        <p>
+            At Élan, every dish and every cup is designed
+            to awaken the senses. From slow-brewed coffees
+            to thoughtfully plated cuisine, our philosophy
+            is rooted in quality, restraint, and elegance.
+        </p>
+    </div>
+</section>
+
+<section class="fade">
+    <div class="title">
+        <h2>Signature Selections</h2>
+        <p>Restaurant & café classics</p>
+    </div>
+    <div class="menu">
+        <div class="menu-card">
+            <h3>Élan Cappuccino</h3>
+            <p>Single-origin beans</p>
+            <span>₹320</span>
+        </div>
+        <div class="menu-card">
+            <h3>Truffle Risotto</h3>
+            <p>Seasonal wild mushrooms</p>
+            <span>₹980</span>
+        </div>
+        <div class="menu-card">
+            <h3>Signature Cheesecake</h3>
+            <p>Silk-smooth & refined</p>
+            <span>₹420</span>
+        </div>
+    </div>
+</section>
+
+<section class="chef fade">
+    <img src="https://images.unsplash.com/photo-1541542684-4a8d1b5e0c32">
+    <div>
+        <h2>The Chef’s Table</h2>
+        <p>
+            Led by a passion for understated excellence,
+            our culinary team blends European techniques
+            with modern sensibilities — delivering
+            cuisine that is elegant, balanced, and memorable.
+        </p>
+    </div>
+</section>
+
+<div class="cta fade">
+    <h2>An Evening Awaits</h2>
+    <button>Book a Reservation</button>
+</div>
+
+<footer>
+    © 2026 Élan Restaurant & Café | Luxury Sample Website
+</footer>
+
+<script>
+const fades=document.querySelectorAll('.fade');
+window.addEventListener('scroll',()=>{
+    fades.forEach(el=>{
+        const top=el.getBoundingClientRect().top;
+        if(top<window.innerHeight-100){
+            el.classList.add('show');
+        }
+    });
+});
+</script>
+
+</body>
+</html>

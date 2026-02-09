@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ÉLITE — Luxury Shopping</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:'Inter',sans-serif;
+    background:#f8f8f8;
+    color:#111;
+}
+
+/* TOP BAR */
+.topbar{
+    background:#111;
+    color:#ccc;
+    text-align:center;
+    padding:8px;
+    font-size:13px;
+}
+
+/* NAVBAR */
+nav{
+    background:#fff;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #e5e5e5;
+}
+.logo{
+    font-family:'Playfair Display',serif;
+    font-size:30px;
+    letter-spacing:2px;
+}
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+nav ul li{
+    font-size:14px;
+    cursor:pointer;
+}
+nav ul li:hover{
+    color:#b89b5e;
+}
+.icons{
+    display:flex;
+    gap:20px;
+    font-size:18px;
+}
+
+/* HERO */
+.hero{
+    padding:90px 8%;
+    background:#fff;
+    display:grid;
+    grid-template-columns:1.2fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+.hero h1{
+    font-family:'Playfair Display',serif;
+    font-size:52px;
+    line-height:1.2;
+}
+.hero p{
+    margin:25px 0;
+    max-width:500px;
+    color:#555;
+}
+.hero button{
+    padding:14px 38px;
+    border:1px solid #111;
+    background:#111;
+    color:#fff;
+    font-size:14px;
+    cursor:pointer;
+}
+.hero button:hover{
+    background:#b89b5e;
+    border-color:#b89b5e;
+}
+.hero img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* SECTION */
+section{
+    padding:80px 8%;
+}
+section h2{
+    font-family:'Playfair Display',serif;
+    font-size:36px;
+    margin-bottom:40px;
+}
+
+/* PRODUCTS */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:35px;
+}
+.card{
+    background:#fff;
+    border-radius:14px;
+    padding:20px;
+    transition:.4s;
+}
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 25px 50px rgba(0,0,0,0.1);
+}
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+.brand{
+    font-size:12px;
+    letter-spacing:1px;
+    color:#999;
+    margin-top:12px;
+}
+.card h3{
+    font-size:16px;
+    margin:8px 0;
+}
+.price{
+    font-size:15px;
+    color:#b89b5e;
+}
+.card button{
+    margin-top:15px;
+    width:100%;
+    padding:12px;
+    border:1px solid #111;
+    background:transparent;
+    cursor:pointer;
+}
+.card button:hover{
+    background:#111;
+    color:#fff;
+}
+
+/* BANNER */
+.banner{
+    background:#111;
+    color:#fff;
+    padding:70px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+.banner h2{
+    font-family:'Playfair Display',serif;
+    font-size:38px;
+}
+.banner p{
+    max-width:420px;
+    color:#ccc;
+}
+.banner button{
+    padding:14px 34px;
+    border:none;
+    background:#b89b5e;
+    color:#111;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    background:#111;
+    color:#aaa;
+    padding:50px 8%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:40px;
+}
+footer h4{
+    color:#fff;
+    margin-bottom:15px;
+}
+footer p{
+    font-size:14px;
+    line-height:1.6;
+}
+.copy{
+    background:#000;
+    color:#777;
+    text-align:center;
+    padding:15px;
+    font-size:13px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .hero{
+        grid-template-columns:1fr;
+    }
+    .hero h1{
+        font-size:40px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+    Complimentary Shipping on Luxury Orders
+</div>
+
+<nav>
+    <div class="logo">ÉLITE</div>
+    <ul>
+        <li>Women</li>
+        <li>Men</li>
+        <li>Beauty</li>
+        <li>Watches</li>
+        <li>Brands</li>
+    </ul>
+    <div class="icons">🛍️ 👤</div>
+</nav>
+
+<div class="hero">
+    <div>
+        <h1>Luxury Curated<br>For You</h1>
+        <p>Discover premium brands, timeless fashion, and refined lifestyle essentials.</p>
+        <button>Explore Collection</button>
+    </div>
+    <img src="https://images.unsplash.com/photo-1521335629791-ce4aec67dd47">
+</div>
+
+<section>
+    <h2>Featured Luxury Picks</h2>
+
+    <div class="products">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30">
+            <div class="brand">MICHAEL KORS</div>
+            <h3>Chronograph Watch</h3>
+            <div class="price">₹18,999</div>
+            <button>Add to Bag</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c">
+            <div class="brand">RALPH LAUREN</div>
+            <h3>Luxury Handbag</h3>
+            <div class="price">₹24,499</div>
+            <button>Add to Bag</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657">
+            <div class="brand">TOM FORD</div>
+            <h3>Designer Sunglasses</h3>
+            <div class="price">₹14,999</div>
+            <button>Add to Bag</button>
+        </div>
+    </div>
+</section>
+
+<div class="banner">
+    <div>
+        <h2>Authenticity Guaranteed</h2>
+        <p>Only 100% genuine luxury brands, curated for discerning customers.</p>
+    </div>
+    <button>Shop Luxury</button>
+</div>
+
+<footer>
+    <div>
+        <h4>About ÉLITE</h4>
+        <p>India’s destination for authentic luxury fashion and lifestyle brands.</p>
+    </div>
+    <div>
+        <h4>Customer Care</h4>
+        <p>Contact Us<br>Shipping<br>Returns</p>
+    </div>
+    <div>
+        <h4>Follow Us</h4>
+        <p>Instagram<br>Facebook<br>Twitter</p>
+    </div>
+</footer>
+
+<div class="copy">
+    © 2026 ÉLITE Luxury Ecommerce
+</div>
+
+</body>
+</html>

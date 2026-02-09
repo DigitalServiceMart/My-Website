@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Commerce Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:'Montserrat',sans-serif;
+    background:#f4f2ee;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    background:#121212;
+    padding:40px 8%;
+    text-align:center;
+}
+header h1{
+    font-family:'Playfair Display',serif;
+    color:#d4af37;
+    font-size:42px;
+}
+header p{
+    color:#ccc;
+    margin-top:10px;
+}
+
+/* SECTION */
+section{
+    padding:80px 8%;
+}
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:35px;
+}
+
+/* CARD */
+.card{
+    background:#fff;
+    border-radius:16px;
+    padding:35px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.08);
+    transition:.4s;
+}
+.card:hover{
+    transform:translateY(-12px);
+}
+.card h2{
+    font-family:'Playfair Display',serif;
+    margin-bottom:10px;
+}
+.card p{
+    color:#666;
+    font-size:14px;
+    margin-bottom:25px;
+}
+.card a{
+    display:inline-block;
+    padding:12px 30px;
+    background:#121212;
+    color:#fff;
+    text-decoration:none;
+    font-size:14px;
+}
+.card a:hover{
+    background:#d4af37;
+    color:#121212;
+}
+
+/* FOOTER */
+footer{
+    background:#121212;
+    text-align:center;
+    padding:25px;
+    color:#aaa;
+    font-size:14px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    header h1{
+        font-size:32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>E-Comerce Website Samples</h1>
+    <p>Custom-designed demos for client presentations</p>
+</header>
+
+<section>
+    <div class="grid">
+
+        <div class="card">
+            <h2>E-Comerce Sample 1</h2>
+            <p>Clean & modern café website</p>
+            <a href="eco1.html" target="_blank">View Website</a>
+        </div>
+
+        <div class="card">
+            <h2>E-Comerce Sample 2</h2>
+            <p>Luxury dark-theme café design</p>
+            <a href="eco2.html" target="_blank">View Website</a>
+        </div>
+
+        <div class="card">
+            <h2>E-Comerce Sample 3</h2>
+            <p>Creative café with animations</p>
+            <a href="eco3.html" target="_blank">View Website</a>
+        </div>
+
+        <div class="card">
+            <h2>E-Comerce Sample 4</h2>
+            <p>Minimal premium café layout</p>
+            <a href="eco4.html" target="_blank">View Website</a>
+        </div>
+
+        <div class="card">
+            <h2>Restaurant Sample 1</h2>
+            <p>Professional fine-dining website</p>
+            <a href="restaurant1.html" target="_blank">View Website</a>
+        </div>
+
+        <div class="card">
+            <h2>Restaurant Sample 2</h2>
+            <p>Ultra-luxury restaurant & café</p>
+            <a href="restaurant2.html" target="_blank">View Website</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 | Website Portfolio for Client Pitch
+</footer>
+
+</body>
+</html>

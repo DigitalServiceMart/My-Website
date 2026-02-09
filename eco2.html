@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUXORA — Premium Store</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+body{
+    background:linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+    color:#fff;
+    display:flex;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:260px;
+    height:100vh;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    padding:30px 20px;
+    position:fixed;
+}
+.sidebar h1{
+    font-size:26px;
+    margin-bottom:40px;
+    text-align:center;
+    letter-spacing:2px;
+}
+.sidebar a{
+    display:block;
+    color:#fff;
+    text-decoration:none;
+    padding:15px 20px;
+    margin-bottom:10px;
+    border-radius:12px;
+    transition:.3s;
+}
+.sidebar a:hover{
+    background:rgba(255,255,255,0.15);
+}
+
+/* MAIN */
+.main{
+    margin-left:260px;
+    width:100%;
+}
+
+/* HERO */
+.hero{
+    padding:90px 8%;
+}
+.hero h2{
+    font-size:52px;
+    line-height:1.2;
+}
+.hero p{
+    margin:20px 0 35px;
+    max-width:500px;
+    opacity:.85;
+}
+.hero button{
+    padding:14px 40px;
+    border:none;
+    background:#ffd700;
+    color:#000;
+    font-size:15px;
+    cursor:pointer;
+    border-radius:30px;
+}
+
+/* PRODUCTS */
+.products{
+    padding:60px 8%;
+}
+.products h3{
+    font-size:30px;
+    margin-bottom:40px;
+}
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:35px;
+}
+.card{
+    background:rgba(255,255,255,0.12);
+    border-radius:20px;
+    padding:25px;
+    backdrop-filter:blur(10px);
+    transition:.4s;
+}
+.card:hover{
+    transform:translateY(-12px);
+}
+.card img{
+    width:100%;
+    border-radius:15px;
+}
+.card h4{
+    margin:15px 0 5px;
+}
+.card span{
+    color:#ffd700;
+    font-size:18px;
+}
+.card button{
+    margin-top:15px;
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#fff;
+    color:#000;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    padding:30px;
+    text-align:center;
+    opacity:.6;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .sidebar{
+        position:relative;
+        width:100%;
+        height:auto;
+    }
+    .main{
+        margin-left:0;
+    }
+    body{
+        flex-direction:column;
+    }
+    .hero h2{
+        font-size:38px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h1>LUXORA</h1>
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">Collections</a>
+    <a href="#">Cart</a>
+    <a href="#">Account</a>
+</div>
+
+<div class="main">
+
+<section class="hero">
+    <h2>Luxury That<br>Defines You</h2>
+    <p>Premium fashion, accessories and lifestyle products crafted for elegance.</p>
+    <button>Shop Now</button>
+</section>
+
+<section class="products">
+    <h3>Featured Products</h3>
+
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30" alt="">
+            <h4>Luxury Watch</h4>
+            <span>₹14,999</span>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff" alt="">
+            <h4>Premium Sneakers</h4>
+            <span>₹9,499</span>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657" alt="">
+            <h4>Designer Sunglasses</h4>
+            <span>₹5,999</span>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 LUXORA — Premium Ecommerce Experience
+</footer>
+
+</div>
+
+</body>
+</html>

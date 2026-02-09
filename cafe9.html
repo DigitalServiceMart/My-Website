@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LYST — Scandinavian Café</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:'Inter',sans-serif;
+    background:#f7f6f3;
+    color:#2b2b2b;
+    overflow-x:hidden;
+}
+
+/* NAV */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    padding:22px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(247,246,243,.9);
+    backdrop-filter:blur(10px);
+    z-index:10;
+}
+nav h1{
+    font-family:'Playfair Display',serif;
+    font-size:26px;
+    letter-spacing:1px;
+}
+nav a{
+    text-decoration:none;
+    color:#2b2b2b;
+    margin-left:30px;
+    font-size:14px;
+    opacity:.7;
+}
+nav a:hover{opacity:1;}
+
+/* HERO */
+.hero{
+    height:100vh;
+    padding:0 8%;
+    display:flex;
+    align-items:center;
+    background:
+    linear-gradient(to bottom,rgba(247,246,243,.6),rgba(247,246,243,.9)),
+    url("https://images.unsplash.com/photo-1509042239860-f550ce710b93");
+    background-size:cover;
+    background-position:center;
+}
+.hero-content{
+    max-width:520px;
+    animation:fadeUp 1.8s ease;
+}
+.hero h2{
+    font-family:'Playfair Display',serif;
+    font-size:58px;
+    line-height:1.2;
+}
+.hero span{color:#8aa399;}
+.hero p{
+    margin:25px 0 40px;
+    font-size:15px;
+    opacity:.8;
+}
+.hero button{
+    padding:14px 40px;
+    border:1px solid #2b2b2b;
+    background:transparent;
+    font-size:13px;
+    cursor:pointer;
+}
+
+/* SECTION */
+section{
+    padding:120px 8%;
+}
+
+/* ABOUT */
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+.about img{
+    width:100%;
+    border-radius:20px;
+}
+.about h3{
+    font-family:'Playfair Display',serif;
+    font-size:42px;
+}
+.about p{
+    margin-top:25px;
+    opacity:.8;
+}
+
+/* MENU */
+.menu{
+    background:#ffffff;
+    border-radius:40px;
+}
+.menu h3{
+    font-family:'Playfair Display',serif;
+    font-size:42px;
+    text-align:center;
+    margin-bottom:70px;
+}
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:50px;
+}
+.menu-item{
+    text-align:center;
+}
+.menu-item h4{
+    font-family:'Playfair Display',serif;
+    font-size:22px;
+}
+.menu-item span{
+    display:block;
+    margin:12px 0;
+    color:#8aa399;
+}
+.menu-item p{
+    font-size:14px;
+    opacity:.7;
+}
+
+/* PHILOSOPHY */
+.philosophy{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+.philosophy h3{
+    font-family:'Playfair Display',serif;
+    font-size:42px;
+}
+.philosophy p{
+    margin-top:25px;
+    opacity:.8;
+}
+
+/* VISIT */
+.visit{
+    text-align:center;
+    background:#8aa399;
+    color:#fff;
+    border-radius:40px;
+}
+.visit h2{
+    font-family:'Playfair Display',serif;
+    font-size:46px;
+}
+.visit p{
+    margin:20px auto 40px;
+    max-width:600px;
+    opacity:.9;
+}
+.visit button{
+    padding:15px 55px;
+    border:none;
+    background:#fff;
+    color:#2b2b2b;
+    font-size:13px;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    padding:50px;
+    text-align:center;
+    font-size:13px;
+    opacity:.6;
+}
+
+/* ANIM */
+@keyframes fadeUp{
+    from{opacity:0;transform:translateY(40px);}
+    to{opacity:1;transform:translateY(0);}
+}
+
+/* MOBILE */
+@media(max-width:900px){
+    .hero h2{font-size:40px;}
+    .about,.philosophy{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>LYST</h1>
+    <div>
+        <a href="#">Story</a>
+        <a href="#">Menu</a>
+        <a href="#">Philosophy</a>
+        <a href="#">Visit</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Slow Coffee.<br><span>Nordic Soul.</span></h2>
+        <p>A Scandinavian café celebrating minimal design, slow mornings, and carefully crafted brews.</p>
+        <button>Explore Menu</button>
+    </div>
+</section>
+
+<section class="about">
+    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+    <div>
+        <h3>Our Story</h3>
+        <p>Inspired by Nordic cafés, LYST is a space for quiet conversations, warm pastries, and thoughtfully brewed coffee.</p>
+    </div>
+</section>
+
+<section class="menu">
+    <h3>Café Menu</h3>
+    <div class="menu-grid">
+        <div class="menu-item">
+            <h4>Filter Coffee</h4>
+            <span>₹280</span>
+            <p>Light roast, floral notes.</p>
+        </div>
+        <div class="menu-item">
+            <h4>Cinnamon Bun</h4>
+            <span>₹220</span>
+            <p>Traditional Swedish recipe.</p>
+        </div>
+        <div class="menu-item">
+            <h4>Oat Latte</h4>
+            <span>₹340</span>
+            <p>Smooth, creamy, balanced.</p>
+        </div>
+    </div>
+</section>
+
+<section class="philosophy">
+    <div>
+        <h3>Our Philosophy</h3>
+        <p>We believe in simplicity, sustainability, and slowing down. Every detail is intentional — from our beans to our space.</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2" style="width:100%;border-radius:20px;">
+</section>
+
+<section class="visit">
+    <h2>Visit LYST</h2>
+    <p>Open daily for slow mornings, quiet afternoons, and warm conversations.</p>
+    <button>Get Directions</button>
+</section>
+
+<footer>
+    © 2026 LYST — Scandinavian Café
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAHARAAJ — Royal Indian Dining</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0c0a08;
+    color:#f5e6c8;
+    overflow-x:hidden;
+}
+
+/* NAV */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    padding:22px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(12,10,8,.92);
+    border-bottom:1px solid rgba(245,230,200,.15);
+    z-index:10;
+}
+nav h1{
+    font-family:'Cinzel',serif;
+    letter-spacing:3px;
+    font-size:28px;
+}
+nav a{
+    text-decoration:none;
+    color:#f5e6c8;
+    margin-left:30px;
+    font-size:14px;
+    opacity:.75;
+}
+nav a:hover{opacity:1;}
+
+/* HERO */
+.hero{
+    height:100vh;
+    padding:0 8%;
+    display:flex;
+    align-items:center;
+    background:
+    linear-gradient(to bottom,rgba(12,10,8,.35),rgba(12,10,8,.95)),
+    url("https://images.unsplash.com/photo-1604908554029-04d11f47a93b");
+    background-size:cover;
+    background-position:center;
+}
+.hero-content{
+    max-width:620px;
+    animation:fadeUp 2.2s ease;
+}
+.hero h2{
+    font-family:'Cinzel',serif;
+    font-size:64px;
+    line-height:1.1;
+    letter-spacing:3px;
+}
+.hero span{
+    color:#d4af37;
+}
+.hero p{
+    margin:30px 0 45px;
+    opacity:.85;
+}
+.hero button{
+    padding:16px 55px;
+    background:#d4af37;
+    color:#0c0a08;
+    border:none;
+    font-size:13px;
+    letter-spacing:2px;
+    cursor:pointer;
+}
+
+/* SECTION */
+section{
+    padding:120px 8%;
+}
+
+/* HERITAGE */
+.heritage{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:80px;
+    align-items:center;
+}
+.heritage img{
+    width:100%;
+    border-radius:14px;
+}
+.heritage h3{
+    font-family:'Cinzel',serif;
+    font-size:44px;
+    letter-spacing:2px;
+}
+.heritage p{
+    margin-top:25px;
+    opacity:.85;
+}
+
+/* MENU */
+.menu{
+    background:rgba(255,255,255,.03);
+    border-radius:40px;
+}
+.menu h3{
+    font-family:'Cinzel',serif;
+    font-size:44px;
+    text-align:center;
+    margin-bottom:70px;
+}
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:50px;
+}
+.menu-item{
+    text-align:center;
+}
+.menu-item h4{
+    font-family:'Cinzel',serif;
+    font-size:24px;
+    letter-spacing:1px;
+}
+.menu-item span{
+    display:block;
+    margin:12px 0;
+    color:#d4af37;
+}
+.menu-item p{
+    font-size:14px;
+    opacity:.75;
+}
+
+/* BANQUET */
+.banquet{
+    background:
+    linear-gradient(to right,rgba(12,10,8,.85),rgba(12,10,8,.95)),
+    url("https://images.unsplash.com/photo-1601050690597-cb6f0f8a5d33");
+    background-size:cover;
+    background-position:center;
+    border-radius:40px;
+    padding:130px 8%;
+}
+.banquet h2{
+    font-family:'Cinzel',serif;
+    font-size:52px;
+}
+.banquet p{
+    max-width:600px;
+    margin:25px 0 40px;
+    opacity:.85;
+}
+.banquet button{
+    padding:16px 55px;
+    background:#f5e6c8;
+    color:#0c0a08;
+    border:none;
+    font-size:13px;
+    cursor:pointer;
+}
+
+/* RESERVE */
+.reserve{
+    text-align:center;
+}
+.reserve h2{
+    font-family:'Cinzel',serif;
+    font-size:50px;
+}
+.reserve p{
+    margin:20px auto 40px;
+    max-width:600px;
+    opacity:.85;
+}
+.reserve button{
+    padding:16px 60px;
+    background:#d4af37;
+    color:#0c0a08;
+    border:none;
+    font-size:13px;
+    letter-spacing:2px;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    padding:40px;
+    text-align:center;
+    font-size:13px;
+    opacity:.6;
+}
+
+/* ANIM */
+@keyframes fadeUp{
+    from{opacity:0;transform:translateY(50px);}
+    to{opacity:1;transform:translateY(0);}
+}
+
+/* MOBILE */
+@media(max-width:900px){
+    .hero h2{font-size:42px;}
+    .heritage{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>MAHARAAJ</h1>
+    <div>
+        <a href="#">Heritage</a>
+        <a href="#">Menu</a>
+        <a href="#">Banquets</a>
+        <a href="#">Reserve</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Dining Fit for<br><span>Royalty</span></h2>
+        <p>Experience the grandeur of Indian royal kitchens through timeless recipes and regal hospitality.</p>
+        <button>Reserve a Table</button>
+    </div>
+</section>
+
+<section class="heritage">
+    <img src="https://images.unsplash.com/photo-1589308078056-fc4b28f3a44c">
+    <div>
+        <h3>Our Heritage</h3>
+        <p>Inspired by royal palaces of India, MAHARAAJ brings the opulence of Mughal and Rajput cuisines to the modern table.</p>
+    </div>
+</section>
+
+<section class="menu">
+    <h3>Royal Specialities</h3>
+    <div class="menu-grid">
+        <div class="menu-item">
+            <h4>Laal Maas</h4>
+            <span>₹1,650</span>
+            <p>Traditional Rajasthani mutton curry.</p>
+        </div>
+        <div class="menu-item">
+            <h4>Paneer Shahjahani</h4>
+            <span>₹1,350</span>
+            <p>Rich cashew gravy with royal spices.</p>
+        </div>
+        <div class="menu-item">
+            <h4>Dum Biryani</h4>
+            <span>₹1,550</span>
+            <p>Slow-cooked aromatic basmati rice.</p>
+        </div>
+    </div>
+</section>
+
+<section class="banquet">
+    <h2>Royal Banquets & Weddings</h2>
+    <p>Celebrate weddings, corporate gatherings, and royal feasts in our grand banquet halls.</p>
+    <button>Plan an Event</button>
+</section>
+
+<section class="reserve">
+    <h2>Reserve Your Table</h2>
+    <p>Indulge in heritage dining curated for royalty.</p>
+    <button>Book Now</button>
+</section>
+
+<footer>
+    © 2026 MAHARAAJ — Royal Indian Dining
+</footer>
+
+</body>
+</html>

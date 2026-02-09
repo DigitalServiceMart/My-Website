@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FASHIONLY — Online Fashion Store</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+body{
+    background:#f5f5f5;
+    color:#222;
+}
+
+/* NAVBAR */
+nav{
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:#fff;
+    border-bottom:1px solid #e5e5e5;
+}
+.nav-top{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:15px 6%;
+}
+.logo{
+    font-size:26px;
+    font-weight:700;
+    color:#ff3f6c;
+}
+.menu{
+    display:flex;
+    gap:25px;
+    font-size:14px;
+    font-weight:600;
+}
+.menu span{
+    cursor:pointer;
+}
+.search{
+    flex:1;
+    margin:0 30px;
+}
+.search input{
+    width:100%;
+    padding:12px 15px;
+    border:none;
+    background:#f0f0f0;
+    border-radius:4px;
+}
+.icons{
+    display:flex;
+    gap:20px;
+    font-size:18px;
+}
+
+/* SALE STRIP */
+.sale{
+    background:#ff3f6c;
+    color:#fff;
+    text-align:center;
+    padding:10px;
+    font-size:14px;
+    font-weight:500;
+}
+
+/* HERO */
+.hero{
+    padding:40px 6%;
+}
+.hero img{
+    width:100%;
+    border-radius:8px;
+}
+
+/* SECTION */
+section{
+    padding:50px 6%;
+}
+section h2{
+    font-size:22px;
+    margin-bottom:25px;
+}
+
+/* PRODUCTS */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:25px;
+}
+.card{
+    background:#fff;
+    border-radius:6px;
+    overflow:hidden;
+    transition:.3s;
+}
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 15px 30px rgba(0,0,0,0.08);
+}
+.card img{
+    width:100%;
+}
+.info{
+    padding:12px;
+}
+.brand{
+    font-size:13px;
+    font-weight:600;
+}
+.name{
+    font-size:13px;
+    color:#666;
+    margin:4px 0;
+}
+.price{
+    font-size:14px;
+    font-weight:600;
+}
+.price span{
+    color:#ff3f6c;
+    margin-left:8px;
+}
+
+/* CATEGORY BANNER */
+.category{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:20px;
+}
+.cat{
+    background:#fff;
+    padding:25px;
+    text-align:center;
+    border-radius:6px;
+    font-weight:600;
+}
+
+/* FOOTER */
+footer{
+    background:#111;
+    color:#aaa;
+    padding:50px 6%;
+}
+footer h4{
+    color:#fff;
+    margin-bottom:15px;
+}
+footer p{
+    font-size:14px;
+    line-height:1.7;
+}
+.footer-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:40px;
+}
+.copy{
+    text-align:center;
+    margin-top:30px;
+    font-size:13px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .menu{
+        display:none;
+    }
+    .search{
+        display:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="nav-top">
+        <div class="logo">FASHIONLY</div>
+
+        <div class="menu">
+            <span>Men</span>
+            <span>Women</span>
+            <span>Kids</span>
+            <span>Beauty</span>
+            <span>Footwear</span>
+            <span>Accessories</span>
+        </div>
+
+        <div class="search">
+            <input type="text" placeholder="Search for products, brands & more">
+        </div>
+
+        <div class="icons">👤 ❤️ 🛒</div>
+    </div>
+</nav>
+
+<div class="sale">
+    END OF SEASON SALE — UP TO 70% OFF
+</div>
+
+<div class="hero">
+    <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f">
+</div>
+
+<section>
+    <h2>Top Categories</h2>
+    <div class="category">
+        <div class="cat">Men’s Wear</div>
+        <div class="cat">Women’s Wear</div>
+        <div class="cat">Sportswear</div>
+        <div class="cat">Footwear</div>
+    </div>
+</section>
+
+<section>
+    <h2>Trending Products</h2>
+
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1521335629791-ce4aec67dd47">
+            <div class="info">
+                <div class="brand">H&M</div>
+                <div class="name">Printed Cotton T-Shirt</div>
+                <div class="price">₹799 <span>40% OFF</span></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c">
+            <div class="info">
+                <div class="brand">ZARA</div>
+                <div class="name">Slim Fit Casual Shirt</div>
+                <div class="price">₹1,499 <span>30% OFF</span></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+            <div class="info">
+                <div class="brand">NIKE</div>
+                <div class="name">Running Sneakers</div>
+                <div class="price">₹3,999 <span>25% OFF</span></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657">
+            <div class="info">
+                <div class="brand">RAY-BAN</div>
+                <div class="name">Classic Sunglasses</div>
+                <div class="price">₹5,499 <span>20% OFF</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-grid">
+        <div>
+            <h4>Online Shopping</h4>
+            <p>Men<br>Women<br>Kids<br>Beauty</p>
+        </div>
+        <div>
+            <h4>Customer Care</h4>
+            <p>Contact Us<br>Returns<br>FAQ</p>
+        </div>
+        <div>
+            <h4>About</h4>
+            <p>About Us<br>Careers<br>Press</p>
+        </div>
+    </div>
+    <div class="copy">
+        © 2026 FASHIONLY — Fashion for Everyone
+    </div>
+</footer>
+
+</body>
+</html>

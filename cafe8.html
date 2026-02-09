@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKYÉ — Rooftop Lounge</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0e0e0e;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* NAV */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:22px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,.45);
+    backdrop-filter:blur(12px);
+    z-index:10;
+}
+nav h1{
+    font-family:'Playfair Display',serif;
+    font-size:26px;
+    letter-spacing:2px;
+}
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:35px;
+    font-size:14px;
+    opacity:.85;
+}
+nav a:hover{opacity:1;}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(to bottom,rgba(0,0,0,.25),rgba(0,0,0,.85)),
+    url("https://images.unsplash.com/photo-1504674900247-0877df9cc836");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding:0 8%;
+}
+.hero-content{
+    max-width:600px;
+    animation:fadeUp 2s ease;
+}
+.hero h2{
+    font-family:'Playfair Display',serif;
+    font-size:64px;
+    line-height:1.1;
+}
+.hero span{
+    color:#d4af37;
+}
+.hero p{
+    margin:25px 0 40px;
+    opacity:.85;
+}
+.hero button{
+    padding:16px 48px;
+    border:none;
+    background:#d4af37;
+    color:#000;
+    font-size:14px;
+    letter-spacing:1px;
+    cursor:pointer;
+    border-radius:40px;
+}
+
+/* SECTION */
+section{
+    padding:120px 8%;
+}
+
+/* ABOUT */
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+.about img{
+    width:100%;
+    border-radius:30px;
+}
+.about h3{
+    font-family:'Playfair Display',serif;
+    font-size:42px;
+}
+.about p{
+    margin:25px 0;
+    opacity:.85;
+}
+
+/* MENU */
+.menu{
+    text-align:center;
+}
+.menu h3{
+    font-family:'Playfair Display',serif;
+    font-size:42px;
+    margin-bottom:60px;
+}
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:40px;
+}
+.menu-card{
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:35px;
+    transition:.4s;
+}
+.menu-card:hover{
+    transform:translateY(-12px);
+    background:rgba(255,255,255,.08);
+}
+.menu-card h4{
+    font-family:'Playfair Display',serif;
+    font-size:24px;
+}
+.menu-card span{
+    display:block;
+    margin:15px 0;
+    color:#d4af37;
+    font-size:18px;
+}
+
+/* SUNSET EXPERIENCE */
+.experience{
+    background:
+    linear-gradient(to right,rgba(0,0,0,.75),rgba(0,0,0,.85)),
+    url("https://images.unsplash.com/photo-1498654896293-37aacf113fd9");
+    background-size:cover;
+    background-position:center;
+    border-radius:40px;
+    padding:120px 8%;
+    text-align:center;
+}
+.experience h2{
+    font-family:'Playfair Display',serif;
+    font-size:48px;
+}
+.experience p{
+    margin:20px auto 40px;
+    max-width:600px;
+    opacity:.85;
+}
+.experience button{
+    padding:16px 55px;
+    border:none;
+    background:#fff;
+    color:#000;
+    font-size:14px;
+    cursor:pointer;
+    border-radius:40px;
+}
+
+/* RESERVE */
+.reserve{
+    text-align:center;
+}
+.reserve h2{
+    font-family:'Playfair Display',serif;
+    font-size:46px;
+}
+.reserve p{
+    margin:20px auto 40px;
+    max-width:600px;
+    opacity:.85;
+}
+.reserve button{
+    padding:16px 60px;
+    border:none;
+    background:#d4af37;
+    color:#000;
+    font-size:14px;
+    cursor:pointer;
+    border-radius:40px;
+}
+
+/* FOOTER */
+footer{
+    padding:40px;
+    text-align:center;
+    font-size:14px;
+    opacity:.6;
+}
+
+/* ANIM */
+@keyframes fadeUp{
+    from{opacity:0;transform:translateY(40px);}
+    to{opacity:1;transform:translateY(0);}
+}
+
+/* MOBILE */
+@media(max-width:900px){
+    .hero h2{font-size:42px;}
+    .about{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>SKYÉ</h1>
+    <div>
+        <a href="#">About</a>
+        <a href="#">Menu</a>
+        <a href="#">Experience</a>
+        <a href="#">Reserve</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Above The City.<br><span>Beyond Ordinary.</span></h2>
+        <p>A luxury rooftop lounge offering handcrafted cocktails, gourmet bites, and unforgettable sunset views.</p>
+        <button>Reserve a Table</button>
+    </div>
+</section>
+
+<section class="about">
+    <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1">
+    <div>
+        <h3>The Rooftop Experience</h3>
+        <p>SKYÉ is where evenings unfold slowly — golden sunsets, elegant conversations, premium spirits, and panoramic city views.</p>
+    </div>
+</section>
+
+<section class="menu">
+    <h3>Signature Cocktails</h3>
+    <div class="menu-grid">
+        <div class="menu-card">
+            <h4>Golden Hour</h4>
+            <span>₹950</span>
+            <p>Gin, citrus, elderflower.</p>
+        </div>
+        <div class="menu-card">
+            <h4>Midnight Sky</h4>
+            <span>₹1,150</span>
+            <p>Dark rum, spice, smoked orange.</p>
+        </div>
+        <div class="menu-card">
+            <h4>Velvet Rosé</h4>
+            <span>₹1,050</span>
+            <p>Vodka, berries, champagne foam.</p>
+        </div>
+    </div>
+</section>
+
+<section class="experience">
+    <h2>Sunsets Worth Dressing Up For</h2>
+    <p>Live DJs, curated evenings, and a skyline that transforms every night into a celebration.</p>
+    <button>View Evenings</button>
+</section>
+
+<section class="reserve">
+    <h2>Reserve Your Evening</h2>
+    <p>Limited tables. Elevated experiences. Book ahead to secure your place above the city.</p>
+    <button>Book Now</button>
+</section>
+
+<footer>
+    © 2026 SKYÉ — Luxury Rooftop Lounge
+</footer>
+
+</body>
+</html>

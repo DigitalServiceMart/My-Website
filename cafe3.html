@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aurum Restaurant</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:'Montserrat',sans-serif;
+    background:#faf8f5;
+    color:#333;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(20,15,10,0.95);
+    z-index:1000;
+}
+nav h1{
+    font-family:'Playfair Display',serif;
+    color:#d4af37;
+    font-size:26px;
+}
+nav a{
+    color:#eee;
+    margin-left:30px;
+    text-decoration:none;
+    font-size:14px;
+}
+nav a:hover{
+    color:#d4af37;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0") center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+}
+.hero h2{
+    font-family:'Playfair Display',serif;
+    font-size:54px;
+    color:#fff;
+}
+.hero p{
+    margin:20px 0 30px;
+    color:#eee;
+    font-size:18px;
+}
+.hero button{
+    padding:14px 38px;
+    background:#d4af37;
+    border:none;
+    font-size:15px;
+    cursor:pointer;
+}
+
+/* SECTION */
+section{
+    padding:90px 8%;
+}
+.title{
+    text-align:center;
+    margin-bottom:60px;
+}
+.title h2{
+    font-family:'Playfair Display',serif;
+    font-size:38px;
+}
+.title p{
+    color:#777;
+}
+
+/* ABOUT */
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+.about img{
+    width:100%;
+    border-radius:10px;
+}
+.about p{
+    line-height:1.8;
+    color:#555;
+}
+
+/* MENU */
+.menu{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+.menu-card{
+    background:#fff;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    transition:.4s;
+}
+.menu-card:hover{
+    transform:translateY(-10px);
+}
+.menu-card h3{
+    font-family:'Playfair Display',serif;
+    margin-bottom:10px;
+}
+.menu-card span{
+    color:#d4af37;
+    font-weight:600;
+}
+
+/* CHEF */
+.chef{
+    background:#140f0a;
+    color:#eee;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+.chef img{
+    width:100%;
+    border-radius:12px;
+}
+.chef h2{
+    font-family:'Playfair Display',serif;
+    color:#d4af37;
+}
+.chef p{
+    margin-top:15px;
+    line-height:1.8;
+    color:#ccc;
+}
+
+/* CTA */
+.cta{
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("https://images.unsplash.com/photo-1555396273-367ea4eb4db5") center/cover;
+    text-align:center;
+    padding:120px 20px;
+}
+.cta h2{
+    font-family:'Playfair Display',serif;
+    color:#fff;
+    font-size:44px;
+}
+.cta button{
+    margin-top:25px;
+    padding:15px 42px;
+    background:#d4af37;
+    border:none;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    background:#140f0a;
+    color:#aaa;
+    text-align:center;
+    padding:30px;
+}
+
+/* ANIMATIONS */
+.reveal{
+    opacity:0;
+    transform:translateY(40px);
+    transition:1s;
+}
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .about,.chef{
+        grid-template-columns:1fr;
+    }
+    .hero h2{
+        font-size:36px;
+    }
+    nav div{
+        display:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>Aurum</h1>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">Chef</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <div>
+        <h2>Fine Dining Redefined</h2>
+        <p>Exquisite flavors, timeless elegance</p>
+        <button>Reserve a Table</button>
+    </div>
+</div>
+
+<section class="reveal">
+    <div class="title">
+        <h2>About Aurum</h2>
+        <p>A legacy of taste</p>
+    </div>
+    <div class="about">
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de">
+        <p>
+            Aurum Restaurant brings together refined cuisine,
+            warm hospitality, and an elegant ambiance.
+            Every dish is prepared with precision, passion,
+            and the finest ingredients sourced locally.
+        </p>
+    </div>
+</section>
+
+<section class="reveal">
+    <div class="title">
+        <h2>Signature Menu</h2>
+        <p>Chef’s recommendations</p>
+    </div>
+    <div class="menu">
+        <div class="menu-card">
+            <h3>Grilled Lamb Chops</h3>
+            <p>Herb marination & jus</p>
+            <span>₹890</span>
+        </div>
+        <div class="menu-card">
+            <h3>Truffle Pasta</h3>
+            <p>Wild mushrooms & cream</p>
+            <span>₹720</span>
+        </div>
+        <div class="menu-card">
+            <h3>Royal Butter Chicken</h3>
+            <p>Slow-cooked richness</p>
+            <span>₹650</span>
+        </div>
+    </div>
+</section>
+
+<section class="chef reveal">
+    <img src="https://images.unsplash.com/photo-1541542684-4a8d1b5e0c32">
+    <div>
+        <h2>Meet Our Head Chef</h2>
+        <p>
+            With over 15 years of culinary expertise,
+            our head chef crafts dishes that blend tradition
+            with modern gastronomy — delivering unforgettable experiences.
+        </p>
+    </div>
+</section>
+
+<div class="cta reveal">
+    <h2>Reserve Your Experience</h2>
+    <button>Book a Table</button>
+</div>
+
+<footer>
+    © 2026 Aurum Restaurant | Premium Sample Website
+</footer>
+
+<script>
+const reveals=document.querySelectorAll('.reveal');
+window.addEventListener('scroll',()=>{
+    reveals.forEach(r=>{
+        const top=r.getBoundingClientRect().top;
+        if(top<window.innerHeight-100){
+            r.classList.add('active');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
